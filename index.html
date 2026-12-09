@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calame · Saint-Josse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Jost:wght@400;500;600&family=Caveat:wght@600&display=swap">
+<style>
+:root{--g:#27AE60;--gd:#1d7f47;--ink:#17261d;--bg:#f4faf5;--card:#fff;--line:#d6eadb}
+@media (prefers-color-scheme:dark){:root{--ink:#e7f2ea;--bg:#0f1712;--card:#16211a;--line:#24362a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Jost,system-ui,sans-serif}
+.mock{background:#111;color:#fff;text-align:center;font:600 13px/26px system-ui;padding:0 12px}
+header{background:var(--g);color:#fff;padding:48px 16px 88px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-40px;height:90px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
+.wrap{max-width:860px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:64px;height:64px;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.hand{font-family:Caveat,cursive;font-size:26px;line-height:1}
+h1{font-family:Fraunces,serif;font-weight:800;font-size:clamp(44px,9vw,84px);line-height:1;margin:22px 0 10px}
+.lead{font-size:20px;max-width:34ch;margin:0;opacity:.95}
+main{padding:0 16px 40px}
+h2{font-family:Fraunces,serif;font-size:32px;margin:48px 0 14px;color:var(--gd)}
+@media (prefers-color-scheme:dark){h2{color:var(--g)}}
+.axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.axe{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;border-top:6px solid var(--g)}
+.axe h3{font-family:Fraunces,serif;margin:0 0 6px;font-size:22px}
+.axe p{margin:0;font-size:16px}
+.quote{font-family:Caveat,cursive;font-size:clamp(30px,5vw,42px);color:var(--g);line-height:1.15;margin:48px 0 0;text-align:center}
+.me{background:var(--card);border:1px dashed var(--g);border-radius:18px;padding:22px}
+footer{text-align:center;font-size:14px;opacity:.7;padding:24px 16px 40px}
+</style>
+</head>
+<body>
+<div class="mock">Page personnelle non officielle · ce n'est pas le site de Calame asbl</div>
+<header>
+  <div class="wrap">
+    <div class="brand"><img src="logo.png" alt="Logo Calame"><span class="hand">Saint-Josse-ten-Noode</span></div>
+    <h1>Calame</h1>
+    <p class="lead">Un centre de soutien scolaire, de jeunesse et de soutien à la parentalité, au cœur de Bruxelles.</p>
+  </div>
+</header>
+<main class="wrap">
+  <h2>Ce qu'on y fait</h2>
+  <div class="axes">
+    <div class="axe"><h3>Soutien scolaire</h3><p>Accompagner les élèves dans leur parcours, au quotidien.</p></div>
+    <div class="axe"><h3>Atelier des parents</h3><p>Une séance par mois pour que les parents deviennent de vrais partenaires de l'école.</p></div>
+    <div class="axe"><h3>Projet Young</h3><p>Rendre les projets de Calame accessibles à tous les jeunes, de la 5e secondaire au supérieur.</p></div>
+    <div class="axe"><h3>Culture et citoyenneté</h3><p>Des projets où les jeunes prennent la parole et s'engagent.</p></div>
+    <div class="axe"><h3>Former des profs</h3><p>« Comprendre le décrochage, concevoir l'accrochage », avec des jeunes de Calame en storytelling.</p></div>
+  </div>
+  <p class="quote">Pour que plus personne ne dise « j'étais pas au courant ».</p>
+  <h2>Mon lien avec Calame</h2>
+  <div class="me">
+    <p>J'ai grandi comme jeune à Calame. Aujourd'hui j'y suis animateur et porteur de projets, et j'y fais mon stage d'éducateur spécialisé.</p>
+    <p>— Omar Mettioui</p>
+  </div>
+</main>
+<footer>Projet personnel d'Omar Mettioui · code libre (licence MIT)</footer>
+</body>
+</html>
